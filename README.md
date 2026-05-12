@@ -188,6 +188,8 @@ jupyter notebook
 
 # Results
 
+<img width="665" height="546" alt="image" src="https://github.com/user-attachments/assets/38e442a2-bae5-4378-bc5d-686528abbdc7" />
+
 The project successfully implemented and compared multiple sentiment analysis approaches for app review classification.
 
 Deep learning architectures such as LSTM and GRU demonstrated strong capability in understanding contextual text representations compared to traditional feature extraction approaches. However there are a problem where the model cannot handle the class imbalance, namely the neutral class because its small sample size and no distinctive feature to the other class that make the model hard to catch the pattern.
